@@ -1,138 +1,78 @@
-\# 🚀 Welcome to Kanak Singh Dixit's Repository!
-
-
-
 <div align="center">
 
+# 🕹️ Kanak's Web Dev Quest
 
+### Five levels. One browser. Zero `<blink>` tags.
 
-\# 👋 Hey, I'm Kanak Singh Dixit!
+**Kanak Singh Dixit** · B.Tech CSE (AI & ML) · `RU-26-00960`
 
-
-
-\### 💻 Learner | Developer | Tech Enthusiast
-
-
-
-\*Turning ideas into code, and code into creativity.\*
-
-
-
-\[!\[GitHub](https://img.shields.io/badge/GitHub-Kanakdixit-181717?style=for-the-badge\&logo=github)](https://github.com/kanakdixit)
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-kanakdixit-181717?style=for-the-badge&logo=github)](https://github.com/kanakdixit)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
+---
 
+## 🗺️ Quest map
 
-\---
+| Level | Mission | Skill unlocked | Status |
+|:---:|---|---|:---:|
+| 1 | [🙋 Personal Profile](./Practical_1_Profile) | HTML fundamentals | ✅ |
+| 2 | [🎟️ TechFest 2027 Registration](./Practical_2_Event_Registration) | HTML5 forms and validation | ✅ |
+| 3 | [🪪 Student Card](./Practical_3_Student_Card) | CSS box model, Flexbox, hover | ✅ |
+| 4 | [🧮 Calculator](./Practical_4_Calculator) | JavaScript, events, DOM | ✅ |
+| 5 | [🌐 Portfolio](./Practical_5_Portfolio) | Layout and deployment | ✅ |
 
+## 📸 Level clear screens
 
+<details>
+<summary><b>Level 1: Hello, it's me</b></summary>
+<br>
+<img src="./Practical_1_Profile/output_screenshot.jpeg" alt="Profile page" width="600">
+</details>
 
-\## 🌟 About This Repository
+<details>
+<summary><b>Level 2: You're invited</b></summary>
+<br>
+<img src="./Practical_2_Event_Registration/output_screenshot.jpeg" alt="Registration form" width="600">
+</details>
 
+<details>
+<summary><b>Level 3: ID, please</b></summary>
+<br>
+<img src="./Practical_3_Student_Card/output_screenshot.jpeg" alt="Student card" width="600">
+</details>
 
+<details>
+<summary><b>Level 4: Do not divide by zero</b></summary>
+<br>
+<img src="./Practical_4_Calculator/output_screenshot.jpeg" alt="Calculator" width="600">
+</details>
 
-Welcome to \*\*KanakSinghDixit-RU-26-00960\*\*!
+<details>
+<summary><b>Final level: The portfolio</b></summary>
+<br>
+<img src="./Practical_5_Portfolio/output_screenshot.jpeg" alt="Portfolio page" width="600">
+</details>
 
+## 🎮 How to play
 
-
-This repository is a collection of my academic work, learning experiences, and practical implementation of concepts through technology.
-
-
-
-My goal is to learn by doing, experiment with new ideas, and continuously improve my development skills.
-
-
-
-\## 🎯 Repository Highlights
-
-
-
-\- 📚 Academic learning and practical work
-
-\- 💡 Hands-on implementation of concepts
-
-\- 🧠 Problem-solving and logical thinking
-
-\- 🚀 Continuous learning and improvement
-
-
-
-\## 🛠️ Technologies \& Tools
-
-
-
-Technologies used in this repository will depend on the individual projects and practicals.
-
-
-
-\## 📂 Repository Structure
-
-
-
-```text
-
-KanakSinghDixit-RU-26-00960/
-
-│
-
-├── 📁 Project Files
-
-├── 📁 Practical Work
-
-├── 📁 Resources
-
-└── 📄 README.md
-
+```bash
+git clone https://github.com/kanakdixit/KanakSinghDixit-RU-26-00960.git
 ```
 
+Open any practical folder and double-click `index.html`. No installs needed.
 
+Each folder also has its own `README.md` and a `SOURCE_CODE.md` with the full code.
 
-\## 💫 My Development Philosophy
-
-
-
-> "Great developers are not born; they are built through curiosity, consistency, and countless lines of code."
-
-
-
-I believe every project is an opportunity to learn something new and become a better developer.
-
-
-
-\## 🌐 Connect With Me
-
-
-
-\- 🐙 GitHub: \[@kanakdixit](https://github.com/kanakdixit)
-
-
-
-\---
-
-
+---
 
 <div align="center">
 
+**🏆 Achievement unlocked: scrolled to the bottom**
 
-
-\### ⭐ Thanks for Visiting!
-
-
-
-If you find something interesting here, feel free to explore and share your feedback.
-
-
-
-\*\*Keep Learning. Keep Building. Keep Growing. 🚀\*\*
-
-
-
-Made with ❤️ by \*\*Kanak Singh Dixit\*\*
-
-
+*Leave a ⭐ to save your progress.*
 
 </div>
-
